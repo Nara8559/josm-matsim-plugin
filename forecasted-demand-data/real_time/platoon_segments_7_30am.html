@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_514136f5e7f0204f0a6d755b83b3b3a2 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_514136f5e7f0204f0a6d755b83b3b3a2" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_514136f5e7f0204f0a6d755b83b3b3a2 = L.map(
+                "map_514136f5e7f0204f0a6d755b83b3b3a2",
+                {
+                    center: [37.199933098181816, 126.82666338636365],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_8ad0b1afdb3dfbb972cdfa2aab72eb2e = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_8ad0b1afdb3dfbb972cdfa2aab72eb2e.addTo(map_514136f5e7f0204f0a6d755b83b3b3a2);
+        
+    
+            var poly_line_f1ba98d25de71e9cc314daec9bee649b = L.polyline(
+                [[37.20031226, 126.8262646], [37.20024406, 126.8263382]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 6.3999999999999995}
+            ).addTo(map_514136f5e7f0204f0a6d755b83b3b3a2);
+        
+    
+            poly_line_f1ba98d25de71e9cc314daec9bee649b.bindTooltip(
+                `<div>
+                     u:715 <br>v:716 <br>u_x: (126.8262646 )<br>u_y: (37.20031226 )<br>v_x: (126.8263382 )<br>v_y: (37.20024406 )<br>Slot: 2024-10-24 07:30:00<br>Passengers on edge: 9<br>Vehicles required (cap=8): 2<br>Need >=2 vehicles? True
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_edc5a4175576f98b6552f852df255693 = L.polyline(
+                [[37.20024406, 126.8263382], [37.20017587, 126.8264118]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 6.3999999999999995}
+            ).addTo(map_514136f5e7f0204f0a6d755b83b3b3a2);
+        
+    
+            poly_line_edc5a4175576f98b6552f852df255693.bindTooltip(
+                `<div>
+                     u:716 <br>v:717 <br>u_x: (126.8263382 )<br>u_y: (37.20024406 )<br>v_x: (126.8264118 )<br>v_y: (37.20017587 )<br>Slot: 2024-10-24 07:30:00<br>Passengers on edge: 9<br>Vehicles required (cap=8): 2<br>Need >=2 vehicles? True
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_c83bab8b00ece39f430a431092a4b279 = L.polyline(
+                [[37.20017587, 126.8264118], [37.20010767, 126.8264855]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 6.3999999999999995}
+            ).addTo(map_514136f5e7f0204f0a6d755b83b3b3a2);
+        
+    
+            poly_line_c83bab8b00ece39f430a431092a4b279.bindTooltip(
+                `<div>
+                     u:717 <br>v:718 <br>u_x: (126.8264118 )<br>u_y: (37.20017587 )<br>v_x: (126.8264855 )<br>v_y: (37.20010767 )<br>Slot: 2024-10-24 07:30:00<br>Passengers on edge: 9<br>Vehicles required (cap=8): 2<br>Need >=2 vehicles? True
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_dd14c5ac1fa6f2f6aa8dcbd8555717ec = L.polyline(
+                [[37.20010767, 126.8264855], [37.20003875, 126.826558]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 6.3999999999999995}
+            ).addTo(map_514136f5e7f0204f0a6d755b83b3b3a2);
+        
+    
+            poly_line_dd14c5ac1fa6f2f6aa8dcbd8555717ec.bindTooltip(
+                `<div>
+                     u:718 <br>v:719 <br>u_x: (126.8264855 )<br>u_y: (37.20010767 )<br>v_x: (126.826558 )<br>v_y: (37.20003875 )<br>Slot: 2024-10-24 07:30:00<br>Passengers on edge: 9<br>Vehicles required (cap=8): 2<br>Need >=2 vehicles? True
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_c52664428434b58b968f43317e6d9458 = L.polyline(
+                [[37.20003875, 126.826558], [37.19996895, 126.8266292]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 6.3999999999999995}
+            ).addTo(map_514136f5e7f0204f0a6d755b83b3b3a2);
+        
+    
+            poly_line_c52664428434b58b968f43317e6d9458.bindTooltip(
+                `<div>
+                     u:719 <br>v:720 <br>u_x: (126.826558 )<br>u_y: (37.20003875 )<br>v_x: (126.8266292 )<br>v_y: (37.19996895 )<br>Slot: 2024-10-24 07:30:00<br>Passengers on edge: 9<br>Vehicles required (cap=8): 2<br>Need >=2 vehicles? True
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_ccaf16201114b286fea3aa735f53b21d = L.polyline(
+                [[37.19996895, 126.8266292], [37.19989914, 126.8267004]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 6.3999999999999995}
+            ).addTo(map_514136f5e7f0204f0a6d755b83b3b3a2);
+        
+    
+            poly_line_ccaf16201114b286fea3aa735f53b21d.bindTooltip(
+                `<div>
+                     u:720 <br>v:721 <br>u_x: (126.8266292 )<br>u_y: (37.19996895 )<br>v_x: (126.8267004 )<br>v_y: (37.19989914 )<br>Slot: 2024-10-24 07:30:00<br>Passengers on edge: 9<br>Vehicles required (cap=8): 2<br>Need >=2 vehicles? True
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_8564767e21c3c64601eb3037a569d396 = L.polyline(
+                [[37.19989914, 126.8267004], [37.19982933, 126.8267716]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 6.3999999999999995}
+            ).addTo(map_514136f5e7f0204f0a6d755b83b3b3a2);
+        
+    
+            poly_line_8564767e21c3c64601eb3037a569d396.bindTooltip(
+                `<div>
+                     u:721 <br>v:722 <br>u_x: (126.8267004 )<br>u_y: (37.19989914 )<br>v_x: (126.8267716 )<br>v_y: (37.19982933 )<br>Slot: 2024-10-24 07:30:00<br>Passengers on edge: 9<br>Vehicles required (cap=8): 2<br>Need >=2 vehicles? True
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_334b764ecbc91a9f06d5082a6b6a4a17 = L.polyline(
+                [[37.19982933, 126.8267716], [37.19975952, 126.8268428]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 6.3999999999999995}
+            ).addTo(map_514136f5e7f0204f0a6d755b83b3b3a2);
+        
+    
+            poly_line_334b764ecbc91a9f06d5082a6b6a4a17.bindTooltip(
+                `<div>
+                     u:722 <br>v:723 <br>u_x: (126.8267716 )<br>u_y: (37.19982933 )<br>v_x: (126.8268428 )<br>v_y: (37.19975952 )<br>Slot: 2024-10-24 07:30:00<br>Passengers on edge: 9<br>Vehicles required (cap=8): 2<br>Need >=2 vehicles? True
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_9090bdbc8b812324dc4168164fafb76e = L.polyline(
+                [[37.19975952, 126.8268428], [37.19968971, 126.826914]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 6.3999999999999995}
+            ).addTo(map_514136f5e7f0204f0a6d755b83b3b3a2);
+        
+    
+            poly_line_9090bdbc8b812324dc4168164fafb76e.bindTooltip(
+                `<div>
+                     u:723 <br>v:724 <br>u_x: (126.8268428 )<br>u_y: (37.19975952 )<br>v_x: (126.826914 )<br>v_y: (37.19968971 )<br>Slot: 2024-10-24 07:30:00<br>Passengers on edge: 9<br>Vehicles required (cap=8): 2<br>Need >=2 vehicles? True
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_22329310413cd483f6127308cdbae36e = L.polyline(
+                [[37.19968971, 126.826914], [37.1996199, 126.8269852]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 6.3999999999999995}
+            ).addTo(map_514136f5e7f0204f0a6d755b83b3b3a2);
+        
+    
+            poly_line_22329310413cd483f6127308cdbae36e.bindTooltip(
+                `<div>
+                     u:724 <br>v:725 <br>u_x: (126.826914 )<br>u_y: (37.19968971 )<br>v_x: (126.8269852 )<br>v_y: (37.1996199 )<br>Slot: 2024-10-24 07:30:00<br>Passengers on edge: 9<br>Vehicles required (cap=8): 2<br>Need >=2 vehicles? True
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_c16d4f159358ff90217fbd8bcb371ca2 = L.polyline(
+                [[37.1996199, 126.8269852], [37.1995501, 126.8270565]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 6.3999999999999995}
+            ).addTo(map_514136f5e7f0204f0a6d755b83b3b3a2);
+        
+    
+            poly_line_c16d4f159358ff90217fbd8bcb371ca2.bindTooltip(
+                `<div>
+                     u:725 <br>v:726 <br>u_x: (126.8269852 )<br>u_y: (37.1996199 )<br>v_x: (126.8270565 )<br>v_y: (37.1995501 )<br>Slot: 2024-10-24 07:30:00<br>Passengers on edge: 9<br>Vehicles required (cap=8): 2<br>Need >=2 vehicles? True
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>

@@ -1,0 +1,12 @@
+{
+  "total_trips": 2016,
+  "total_platoonable_trips": 9,
+  "share_platooned": 0.004464285714285714,
+  "avg_est_added_wait_min": 3.5,
+  "assumptions": {
+    "min_platoon_size": 3,
+    "bin_minutes": 15,
+    "max_wait_minutes": 7,
+    "wait_estimate": "min(bin_minutes, max_wait)/2 (heuristic)"
+  }
+}
